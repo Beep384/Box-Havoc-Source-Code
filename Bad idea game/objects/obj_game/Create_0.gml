@@ -1,0 +1,1 @@
+audio_play_sound(mus_box_havoc_theme, 1, true);

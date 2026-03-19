@@ -1,0 +1,11 @@
+default_speed = 4;
+movement_speed = default_speed;
+attack_cooldown = 0;
+xsp = 0;
+ysp = 0;
+hp = 5;
+global.kill_count = 0;
+image_blend = c_white;
+sprint_speed = 8;
+damage_cooldown = 0;
+flash_timer = 0;

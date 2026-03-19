@@ -1,0 +1,1 @@
+instance_deactivate_layer("Pause_Layer");
